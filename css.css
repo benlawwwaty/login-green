@@ -1,0 +1,88 @@
+:root {
+    --bg: #000000;
+    --muted: #bfc6c9;
+    --neon: #1fc91f;
+    --card-bg: rgba(0, 0, 0, 0.95);
+    --font: "Segoe UI", Arial, sans-serif;
+  }
+  
+  * { box-sizing: border-box; }
+  html,body {
+    height: 100%; margin: 0;
+    font-family: var(--font);
+    background: var(--bg);
+    color: var(--muted);
+  }
+  
+  
+  .grid {
+    display: grid;
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    gap: 2px;
+    grid-template-columns: repeat(15, 1fr);
+    grid-template-rows: repeat(10, 1fr);
+    padding: 5px;
+    background: linear-gradient(180deg, transparent 40%, var(--neon) 50%, transparent 60%);
+    background-size: 100% 200%;
+    animation: neonWave 4s infinite linear;
+  }
+  
+  /* حركة الضوء كأنه ماشي فوق وتحت */
+  @keyframes neonWave {
+    0% { background-position: 0 100%; }
+    50% { background-position: 0 0%; }
+    100% { background-position: 0 100%; }
+  }
+  
+  .cell {
+    background: #000;
+    border: 1px solid rgb(20, 19, 19);
+    transition: background 0.2s, box-shadow 0.2s;
+  }
+  .cell.active {
+    background: rgba(17, 255, 4, 0.85);
+    box-shadow: 0 0 12px rgb(11, 255, 11);
+  }
+  
+  
+  .card {
+    position: fixed;
+    top: 50%; left: 50%;
+    transform: translate(-50%,-50%);
+    z-index: 1;
+    width: 320px; max-width: 90%;
+    background: var(--card-bg);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 2px 2px 2px 12px rgb(9, 170, 30);
+  }
+  .hidden { display: none; }
+  
+  .title {
+    margin: 0 0 15px;
+    color: var(--neon);
+    font-weight: 700;
+    text-shadow: #1fc91f 0px 0px 9px;
+  }
+  
+  .form { display: flex; flex-direction: column; gap: 12px; text-align: left; }
+  .lbl { font-size: 13px; color: #f3faf3; display: block; }
+  .lbl input {
+    width: 100%; margin-top: 6px; padding: 10px;
+    border-radius: 6px; border: 1px solid rgb(255, 255, 255);
+    background: rgb(0, 0, 0); color: var(--muted);
+  }
+  .links-row { display: flex; justify-content: space-between; font-size: 13px; }
+  .link { color: #dfdfdf; text-decoration: none; }
+  .link:hover { color: var(--neon); }
+  .btn {
+    padding: 10px; border: none; border-radius: 6px;
+    background: var(--neon); color: #000; font-weight: 700;
+    cursor: pointer;
+  }
+  .nu{
+    text-shadow: #1fc91f 0px 0px 9px;
+  }

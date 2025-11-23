@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Signup Hacker Style</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+  
+  <div class="grid" id="grid"></div>
+
+  
+  <div class="card" id="loginCard">
+    <h3 class="title">SIGN IN !!</h3>
+    <h5 class="nu">Ben_lawwaty</h5>
+    <form class="form" autocomplete="off" novalidate>
+      <label class="lbl">Username
+        <input type="text" required />
+      </label>
+
+      <label class="lbl">Password
+        <input type="password" required />
+      </label>
+
+      <div class="links-row">
+        <a href="#" id="showSignup" class="link">Signup</a>
+        <a href="#" class="link">Forgot Password?</a>
+      </div>
+
+      <button type="submit" class="btn">Login</button>
+    </form>
+  </div>
+
+  
+  <div class="card hidden" id="signupCard">
+    <h3 class="title">SIGN UP</h3>
+    <form class="form" autocomplete="off" novalidate>
+      <label class="lbl">Full Name
+        <input type="text" required />
+      </label>
+
+      <label class="lbl">Username
+        <input type="text" required />
+      </label>
+
+      <label class="lbl">Password
+        <input type="password" required />
+      </label>
+
+      <div class="links-row">
+        <a href="#" id="showLogin" class="link">Back to Login</a>
+      </div>
+
+      <button type="submit" class="btn">Create Account</button>
+    </form>
+  </div>
+
+  <script src="js.js"></script>
+</body>
+</html>
